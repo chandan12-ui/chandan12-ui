@@ -1,5 +1,26 @@
-# 💫 About Me:
-👋 Hi, I'm Chandan Kumar Das<br><br>💻 Full Stack Developer | MERN Stack Developer<br><br>I'm a BCA graduate (2026) and passionate Full Stack Developer who enjoys building responsive, scalable, and user-friendly web applications.<br><br>I work with the MERN Stack (MongoDB, Express.js, React.js, Node.js) and have experience developing full-stack applications with authentication, REST APIs, and database management.<br><br>I also have a strong foundation in Java, Data Structures & Algorithms (DSA), and Object-Oriented Programming (OOP).<br><br>🚀 About Me<br><br>🎓 BCA Graduate from M.P.C. Autonomous College, Baripada.<br><br>💻 Full Stack Developer specializing in MERN Stack.<br><br>🌱 Currently improving my DSA and problem-solving skills.<br><br>🔭 Interested in building real-world web applications.<br><br>👨‍💻 Completed Web Development Internship at CODSOFT.<br><br>🎯 Goal: Become a skilled Software Development Engineer.
+👋 Hi, I'm Chandan Kumar Das
+
+💻 Full Stack Developer | MERN Stack Developer
+
+I'm a BCA graduate (2026) and passionate Full Stack Developer who enjoys building responsive, scalable, and user-friendly web applications.
+
+I work with the MERN Stack (MongoDB, Express.js, React.js, Node.js) and have experience developing full-stack applications with authentication, REST APIs, and database management.
+
+I also have a strong foundation in Java, Data Structures & Algorithms (DSA), and Object-Oriented Programming (OOP).
+
+🚀 About Me
+
+🎓 BCA Graduate from M.P.C. Autonomous College, Baripada.
+
+💻 Full Stack Developer specializing in MERN Stack.
+
+🌱 Currently improving my DSA and problem-solving skills.
+
+🔭 Interested in building real-world web applications.
+
+👨‍💻 Completed Web Development Internship at CODSOFT.
+
+🎯 Goal: Become a skilled Software Development Engineer.
 
 
 ## 🌐 Socials:
